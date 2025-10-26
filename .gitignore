@@ -1,0 +1,10 @@
+.env
+/__pycache__/
+/venv/
+/logs/
+/music/
+search_history.json
+search_history.db
+songs.db
+users.db
+search_results.db
